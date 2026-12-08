@@ -1,0 +1,12 @@
+{
+  "name": "Dulciane e Brancilene — Aprender a Brincar",
+  "short_name": "Dulciane e Brancilene",
+  "lang": "pt",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e9f8ff",
+  "theme_color": "#ffdf72",
+  "description": "Aprender letras, vogais e números a brincar."
+}
